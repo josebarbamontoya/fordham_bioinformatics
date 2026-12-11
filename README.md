@@ -3,7 +3,7 @@
 # Fordham University — CISC 4020 L01 Bioinformatics Course
 * ### Materials for the Fordham University course: CISC 4020 L01 Bioinformatics
 * ### Instructor: Jose Barba
-* ### Classes meet Mondays and Thursdays from 16:00 to 17:15 in classroom LL 602, from August 27 to December 14, 2026
+* ### Classes meet Mondays and Thursdays from 16:00 to 17:15 in classroom LL 602, from August 27 to December 17, 2026
 
 ## Course description
 ### This class is designed to introduce students to the basic concepts and tools of bioinformatics using genomics as a guiding principle. At its core, bioinformatics is all about using computational tools to solve biological problems. Genomics represents a major area of bioinformatics; therefore, the data and tools of this field are emphasized. However, students will be introduced to other areas and be given a chance to conduct independent research in their areas of specific interest. 
